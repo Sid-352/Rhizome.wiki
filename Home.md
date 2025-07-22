@@ -1,4 +1,6 @@
-### Welcome to the official wiki for Rhizome: A PC Remote Control.
+# Welcome to the Rhizome Wiki
+
+Welcome to the official wiki for **Rhizome: A PC Remote Control**.
 
 The wiki provides detailed information on how to set up, use, and get the most out of the application.
 
