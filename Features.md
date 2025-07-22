@@ -24,4 +24,4 @@ You can assign a wide variety of actions to any button:
 * **Text Input**: Program a button to type out any string of text.
 * **Website Launcher**: Open a specific URL in your PC's default browser.
 * **Shell Commands**: Run any command-line script.
-* **Macros**: Combine multiple actions into a single button. See our **Creating Macros** guide for more details.
+* **Macros**: Combine multiple actions into a single button. See our **[Creating Macros](https://github.com/Sid-352/Rhizome/wiki/Creating%E2%80%90Macros)** guide for more details.
