@@ -10,5 +10,5 @@ Getting Started
 
 * [Setup Guide](https://github.com/Sid-352/Rhizome/wiki/Setup-Guide): Steps to get the server and app running.
 
-* [Creating Macros](https://github.com/Sid-352/Rhizome/wiki/Creating-Macros): Guide for Macro creation.
+* [Creating-Macros](https://github.com/Sid-352/Rhizome/wiki/Creating-Macros): Guide for Macro creation.
 
